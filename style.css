@@ -102,7 +102,7 @@ header{
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    padding: 15px;
+    padding: 17px 12px;
 }
 /* second side bar */
 .blue-bg{
@@ -113,7 +113,7 @@ header{
 .navigate{
     display: flex;
     align-items: center;
-    padding: 12px 20px;
+    padding: 8.2px 20px;
     justify-content: space-between;  
 }
 .navigation-heading{
@@ -143,8 +143,11 @@ header{
     color:#fff;
 }
 .navigate-wrapper{
-    margin-top: 30px;
-    margin-bottom: 30px;
+    margin-top: 18px;
+    margin-bottom: 15px;
+}
+.links{
+    margin-top: 20px;
 }
 .sidebar-social-icons{
     border:1px solid grey;
@@ -155,7 +158,8 @@ header{
     padding: 15px;
     border-radius: 5px;
     border: 1px solid rgb(199, 194, 194);
-    margin-top: 200px;
+    margin-top: 170px;
+    
 }
 .second-sidebar{
     width: 470px;
@@ -165,7 +169,7 @@ aside{
     width: 550px;
     display: flex;
     border: 1px solid rgb(199, 194, 194);
-    min-height: 100vh;
+    height: 1150px;
 }
 .main-header-item p{
     font-weight: 500;
@@ -206,10 +210,235 @@ aside{
     padding: 18px;
     border-top-right-radius: 10px;
     border-top-left-radius: 10px;
-    border: 1px solid rgb(199, 194, 194);;
+    border-bottom: 1px solid rgb(199, 194, 194);
 }
-.aside-and-main-wrapper{
+/* main */
+
+/* todo heading */
+.todo{
+    font-weight: 600;
+    font-size: 0.9rem;
+    color:#475166;
+
+}
+.number{
+    border: 1px solid rgb(199, 194, 194);
+    padding: 5px 10px;
+    font-weight: 600;
+    font-size: 0.8rem;
+    color:#475166;
+}
+.todo-heading div{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.todo-heading{
     display:flex;
+    justify-content: space-between;
+    border: 1px solid rgb(199, 194, 194);
+    padding: 12px 20px;
+    border-radius: 7px;
+    align-items: center;
+    margin-bottom: 25px;
+    background-color: white;
+}
+.todo-hero-image{
+    width: 100%;
+    height: auto;
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+.todo-hero{
+    border-radius: 7px;
+    background-color: white;
+    border: 1px solid rgb(199, 194, 194);
+}
+.task{
+    font-weight: 600;
+    font-size: 0.78rem;
+    color: #98a1b3;
+}
+.task-details{
+    color:#475166;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-top: 15px;
+}
+.todo-text img{
+    border-radius: 100%;
+}
+.todo-text{
+    display: flex;
+    justify-content: space-between;
+}
+.todo-text-container{
+    padding: 20px;
+}
+.todo-icons p{
+    color: #98a1b3;
+    font-size: 0.8rem;
+    font-weight: 600;
+    
+}
+.todo-icons{
+    display: flex;
+    align-items: center;
+    margin-top: 18px;
+    gap:14px;
+}
+/* todo content */
+.todo-mini-image{
+    position: relative;
+}
+.todo-mini-image img{
+    border-radius: 100%;
+}
+/* first container multple images */
+.mm-first-mini-image{
+    position: absolute;
+    right: 0px;
+    z-index: 2;
+    
+}
+.mm-second-mini-image{
+    position: absolute;
+    right: 15px;
+}
+.first-mini-image{
+    position: absolute;
+    right: 30px;
+}
+.second-mini-image{
+    position: absolute;
+    right:15px;
+    bottom: 27px;
+    z-index: 2;   
+}
+.third-mini-image{
+    position: absolute;
+    right: 0px;
+}
+.todo-wrapper button{
+    background: transparent;
+    border: none;
+    font-weight: 700;
+    font-size: 0.89rem;
+    color:#7a8499;
+    margin-top: 10px;
+}
+.todo-content{
+    border-radius: 7px;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid rgb(199, 194, 194);
+    display:flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+#red{
+    color:red;
+}
+.copper-canyon-text{
+    display:flex;
+    justify-content: space-between;
+}
+.copper-canyon-content{
+    padding: 20px;
+    border: 1px solid rgb(199, 194, 194);
+    border-radius: 7px;
+    background-color: white;
+    margin-top: 10px;
+}
+.canyon-text-and-image{
+    display: flex;
+    gap:15px;
+    align-items: center;
+}
+.column-two{
+    margin-bottom:10px;
+}
+.circle{
+    border-radius: 100%;
+}
+.development-apps-header p{
+    font-weight: 600;
+    color: #323b4d;
+}
+.development-apps-header div{
+    display:flex;
+    align-items: center;
+    gap:20px;
+}
+.development-apps-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.development-apps-content p{
+    color: #98a1b3;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+.development-apps-content .content{
+    display: flex;
+    align-items: center;
+    gap:18px;  
+}
+.dev-app-image{
+    border-radius: 100%;
+}
+.development-apps-content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding:24px 0px 15px 0px;
+    gap:20px;
+}
+.development-apps hr{
+    background-color: rgb(199, 194, 194);
+    width: calc(100% + 40px);
+    margin-left: -20px;
+}
+.development-apps{
+    background-color: white;
+    padding: 20px;
+    border-radius: 7px;
+    position: absolute;
+    bottom: 40px;
+    right: 30px;
+    width: 350px;
+    height: 270px;
+    border: 1px solid rgb(199, 194, 194);
+}
+.pause-button{
+    display:flex;
+    align-items: center;
+    gap:10px;
+}
+.development-apps-footer .date-heading{
+    color: #98a1b3;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+.development-apps-footer .date{
+    margin-top: 7px;
+    font-weight: 600;
+    color: #323b4d;
+    font-size: 0.8rem;
+}
+.development-apps-footer{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+}
+.main-content{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    margin: 35px;
+    position: relative;
 }
 .main-wrapper{
     border: 1px solid rgb(199, 194, 194);
@@ -220,6 +449,10 @@ aside{
 main{
     width: 100%;
 }
+.aside-and-main-wrapper{
+    display:flex;
+}
+
 .copyright{
     font-weight: 500;
     font-size: 0.9rem;

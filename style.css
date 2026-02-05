@@ -220,8 +220,55 @@ aside{
 main{
     width: 100%;
 }
+.copyright{
+    font-weight: 500;
+    font-size: 0.9rem;
+    color:#475166;
+}
+.language p{
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: #323b4d;  
+
+}
+.language{
+    display:flex;
+    align-items: center;
+    gap:10px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: 1px solid rgb(199, 194, 194);
+}
+.footer-icons img{
+    vertical-align: middle;
+    margin: auto;
+}
+.footer-icons div{
+    border: 1px solid rgb(199, 194, 194);
+    padding: 10px;
+    width:37px;
+    border-radius: 100%;
+    
+}
+.footer-social-icons{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    
+    gap:10px;
+}
+.footer-icons{
+    display:flex;
+    align-items: center;
+    gap:10px;
+}
+.footer-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 footer{
     border: 1px solid rgb(199, 194, 194);
-    padding: 20px;
+    padding: 15px 50px 15px 40px;
 }
 
